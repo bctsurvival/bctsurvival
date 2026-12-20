@@ -7,11 +7,19 @@
   "photos": [
     {
       "image": "/foto/nahrane/20261220_092849.jpg",
-      "caption": ""
+      "caption": "verze 2026"
     },
     {
       "image": "/foto/nahrane/20261220_092812.jpg",
       "caption": ""
+    },
+    {
+      "image": "/foto/nahrane/20250403_142005.jpg",
+      "caption": "verze 2025"
+    },
+    {
+      "image": "/foto/nahrane/20241025_100506.jpg",
+      "caption": "verze 2024"
     }
   ],
   "published": true
